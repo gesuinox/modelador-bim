@@ -1,0 +1,561 @@
+{
+  "versao": 1,
+  "nome": "Pressurizador PL-20 20 mca 350 W",
+  "fabricante": "Lorenzetti",
+  "descricao": "Pressurizador em linha: entrada pela direita com filtro Y (DN20, 3/4\" fêmea) e saída pela esquerda pelo fluxostato (a seta da tampa aponta para a esquerda). Corpo 183 x 164 x 170 mm (ficha Lorenzetti); conexões de latão estimadas pelas fotos.",
+  "categoria": "equipamento_mecanico",
+  "identidade": {
+    "modelo": "PL-20",
+    "fabricante": "Lorenzetti",
+    "url": "https://www.lorenzetti.com.br/produto/pl-20",
+    "descricao": "Pressurizador em linha 20 mca, 350 W, com fluxostato e filtro Y",
+    "comentarios": "127/220 V; vazão máx. 42 l/min; entrada 3/4\" pelo filtro Y, saída 1\" pelo fluxostato"
+  },
+  "materiais": [
+    {
+      "nome": "Ferro pintado vermelho",
+      "cor": "#9E1B22",
+      "brilho": 0.55
+    },
+    {
+      "nome": "Plástico preto",
+      "cor": "#1C1D20",
+      "brilho": 0.3
+    },
+    {
+      "nome": "Latão",
+      "cor": "#C9A34A",
+      "brilho": 0.75
+    },
+    {
+      "nome": "Alumínio",
+      "cor": "#C3C6CA",
+      "brilho": 0.6
+    },
+    {
+      "nome": "Plástico vermelho",
+      "cor": "#C8242B",
+      "brilho": 0.4
+    }
+  ],
+  "parametros": [
+    {
+      "nome": "Largura",
+      "tipo": "comprimento",
+      "valor": 472
+    },
+    {
+      "nome": "Profundidade",
+      "tipo": "comprimento",
+      "valor": 170
+    },
+    {
+      "nome": "Altura",
+      "tipo": "comprimento",
+      "valor": 183
+    },
+    {
+      "nome": "Diametro entrada",
+      "tipo": "comprimento",
+      "valor": 20
+    },
+    {
+      "nome": "Diametro saida",
+      "tipo": "comprimento",
+      "valor": 25
+    },
+    {
+      "nome": "Potencia",
+      "tipo": "numero",
+      "valor": 350
+    },
+    {
+      "nome": "Pressao maxima mca",
+      "tipo": "numero",
+      "valor": 20
+    },
+    {
+      "nome": "Peso",
+      "tipo": "numero",
+      "valor": 5
+    }
+  ],
+  "solidos": [
+    {
+      "id": "base",
+      "tipo": "caixa",
+      "centro": [
+        0,
+        0,
+        6
+      ],
+      "tamanho": [
+        150,
+        120,
+        12
+      ],
+      "material": "Alumínio"
+    },
+    {
+      "id": "pe_esq",
+      "tipo": "mescla",
+      "plano": "XY",
+      "perfilBase": [
+        [
+          -70,
+          -45
+        ],
+        [
+          -30,
+          -45
+        ],
+        [
+          -30,
+          45
+        ],
+        [
+          -70,
+          45
+        ]
+      ],
+      "perfilTopo": [
+        [
+          -50,
+          -30
+        ],
+        [
+          -28,
+          -30
+        ],
+        [
+          -28,
+          30
+        ],
+        [
+          -50,
+          30
+        ]
+      ],
+      "de": 12,
+      "ate": 40,
+      "material": "Alumínio"
+    },
+    {
+      "id": "pe_dir",
+      "tipo": "mescla",
+      "plano": "XY",
+      "perfilBase": [
+        [
+          30,
+          -45
+        ],
+        [
+          70,
+          -45
+        ],
+        [
+          70,
+          45
+        ],
+        [
+          30,
+          45
+        ]
+      ],
+      "perfilTopo": [
+        [
+          28,
+          -30
+        ],
+        [
+          50,
+          -30
+        ],
+        [
+          50,
+          30
+        ],
+        [
+          28,
+          30
+        ]
+      ],
+      "de": 12,
+      "ate": 40,
+      "material": "Alumínio"
+    },
+    {
+      "id": "carcaca",
+      "tipo": "cilindro",
+      "base": [
+        0,
+        -78,
+        100
+      ],
+      "direcao": [
+        0,
+        1,
+        0
+      ],
+      "raio": 72,
+      "altura": 160,
+      "material": "Ferro pintado vermelho"
+    },
+    {
+      "id": "tampa_frontal",
+      "tipo": "cilindro",
+      "base": [
+        0,
+        -78,
+        100
+      ],
+      "direcao": [
+        0,
+        -1,
+        0
+      ],
+      "raio": 62,
+      "altura": 7,
+      "material": "Plástico preto"
+    },
+    {
+      "id": "anel_eixo",
+      "tipo": "cilindro",
+      "base": [
+        0,
+        -85,
+        100
+      ],
+      "direcao": [
+        0,
+        -1,
+        0
+      ],
+      "raio": 18,
+      "altura": 1,
+      "material": "Ferro pintado vermelho"
+    },
+    {
+      "id": "visor_eixo",
+      "tipo": "cilindro",
+      "base": [
+        0,
+        -86,
+        100
+      ],
+      "direcao": [
+        0,
+        -1,
+        0
+      ],
+      "raio": 13,
+      "altura": 1,
+      "material": "Alumínio"
+    },
+    {
+      "id": "caixa_ligacao",
+      "tipo": "caixa",
+      "centro": [
+        5,
+        10,
+        158
+      ],
+      "tamanho": [
+        112,
+        120,
+        50
+      ],
+      "material": "Plástico preto"
+    },
+    {
+      "id": "prensa_cabo",
+      "tipo": "cilindro",
+      "base": [
+        61,
+        10,
+        160
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 11,
+      "altura": 14,
+      "material": "Plástico preto"
+    },
+    {
+      "id": "pescoco_saida",
+      "tipo": "cilindro",
+      "base": [
+        -70,
+        0,
+        100
+      ],
+      "direcao": [
+        -1,
+        0,
+        0
+      ],
+      "raio": 22,
+      "altura": 40,
+      "material": "Latão"
+    },
+    {
+      "id": "uniao_saida",
+      "tipo": "cilindro",
+      "base": [
+        -110,
+        0,
+        100
+      ],
+      "direcao": [
+        -1,
+        0,
+        0
+      ],
+      "raio": 29,
+      "altura": 25,
+      "material": "Latão"
+    },
+    {
+      "id": "fluxostato_corpo",
+      "tipo": "cilindro",
+      "base": [
+        -135,
+        0,
+        100
+      ],
+      "direcao": [
+        -1,
+        0,
+        0
+      ],
+      "raio": 21,
+      "altura": 80,
+      "material": "Latão"
+    },
+    {
+      "id": "fluxostato_base",
+      "tipo": "caixa",
+      "centro": [
+        -172,
+        0,
+        124
+      ],
+      "tamanho": [
+        40,
+        36,
+        10
+      ],
+      "material": "Latão"
+    },
+    {
+      "id": "fluxostato_cabeca",
+      "tipo": "cilindro",
+      "base": [
+        -172,
+        0,
+        129
+      ],
+      "direcao": [
+        0,
+        0,
+        1
+      ],
+      "raio": 22,
+      "altura": 32,
+      "material": "Plástico vermelho"
+    },
+    {
+      "id": "rosca_saida",
+      "tipo": "cilindro",
+      "base": [
+        -215,
+        0,
+        100
+      ],
+      "direcao": [
+        -1,
+        0,
+        0
+      ],
+      "raio": 16,
+      "altura": 30,
+      "material": "Latão"
+    },
+    {
+      "id": "pescoco_entrada",
+      "tipo": "cilindro",
+      "base": [
+        70,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 22,
+      "altura": 40,
+      "material": "Latão"
+    },
+    {
+      "id": "uniao_entrada",
+      "tipo": "cilindro",
+      "base": [
+        110,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 29,
+      "altura": 25,
+      "material": "Latão"
+    },
+    {
+      "id": "filtro_corpo",
+      "tipo": "cilindro",
+      "base": [
+        135,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 20,
+      "altura": 70,
+      "material": "Latão"
+    },
+    {
+      "id": "filtro_sextavado",
+      "tipo": "cilindro",
+      "base": [
+        135,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 24,
+      "altura": 16,
+      "material": "Latão"
+    },
+    {
+      "id": "filtro_boca",
+      "tipo": "cilindro",
+      "base": [
+        205,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "raio": 23,
+      "altura": 22,
+      "material": "Latão"
+    },
+    {
+      "id": "filtro_ramal",
+      "tipo": "cilindro",
+      "base": [
+        165,
+        0,
+        100
+      ],
+      "direcao": [
+        0,
+        -0.6428,
+        -0.766
+      ],
+      "raio": 17,
+      "altura": 48,
+      "material": "Latão"
+    },
+    {
+      "id": "filtro_tampa",
+      "tipo": "cilindro",
+      "base": [
+        165,
+        -30.9,
+        63.2
+      ],
+      "direcao": [
+        0,
+        -0.6428,
+        -0.766
+      ],
+      "raio": 20,
+      "altura": 12,
+      "material": "Latão"
+    }
+  ],
+  "conectores": [
+    {
+      "tipo": "tubo",
+      "sistema": "agua_fria",
+      "fluxo": "entrada",
+      "posicao": [
+        227,
+        0,
+        100
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "diametro": 20,
+      "parametroDiametro": "Diametro entrada",
+      "ligacao": "rosca"
+    },
+    {
+      "tipo": "tubo",
+      "sistema": "agua_fria",
+      "fluxo": "saida",
+      "posicao": [
+        -245,
+        0,
+        100
+      ],
+      "direcao": [
+        -1,
+        0,
+        0
+      ],
+      "diametro": 25,
+      "parametroDiametro": "Diametro saida",
+      "ligacao": "rosca"
+    },
+    {
+      "tipo": "eletrico",
+      "sistema": "potencia",
+      "posicao": [
+        75,
+        10,
+        160
+      ],
+      "direcao": [
+        1,
+        0,
+        0
+      ],
+      "polos": 2,
+      "potencia": 350
+    }
+  ]
+}

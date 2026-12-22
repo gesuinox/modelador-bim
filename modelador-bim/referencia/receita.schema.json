@@ -1,0 +1,387 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Receita de família do GRIFO AI",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "versao",
+    "nome",
+    "categoria",
+    "materiais",
+    "parametros",
+    "solidos"
+  ],
+  "properties": {
+    "versao": {
+      "const": 1
+    },
+    "nome": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "fabricante": {
+      "type": "string",
+      "maxLength": 60
+    },
+    "descricao": {
+      "type": "string",
+      "maxLength": 300
+    },
+    "categoria": {
+      "enum": [
+        "mobiliario",
+        "louca",
+        "equipamento_mecanico",
+        "equipamento_eletrico",
+        "luminaria",
+        "porta",
+        "janela",
+        "estrutura",
+        "generico",
+        "conexao_tubo",
+        "acessorio_tubo"
+      ]
+    },
+    "materiais": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "nome",
+          "cor"
+        ],
+        "properties": {
+          "nome": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "cor": {
+            "type": "string",
+            "pattern": "^#[0-9A-Fa-f]{6}$"
+          },
+          "brilho": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "transparencia": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    "parametros": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "nome",
+          "tipo",
+          "valor"
+        ],
+        "properties": {
+          "nome": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40
+          },
+          "tipo": {
+            "enum": [
+              "comprimento",
+              "numero",
+              "texto",
+              "sim_nao"
+            ]
+          },
+          "valor": {
+            "type": [
+              "number",
+              "string",
+              "boolean"
+            ]
+          },
+          "instancia": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "solidos": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 60,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "tipo"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]{1,40}$"
+          },
+          "tipo": {
+            "enum": [
+              "caixa",
+              "cilindro",
+              "revolucao",
+              "extrusao",
+              "varredura",
+              "mescla"
+            ]
+          },
+          "material": {
+            "type": "string"
+          },
+          "vazio": {
+            "type": "boolean"
+          },
+          "centro": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "tamanho": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "rotacaoZ": {
+            "type": "number"
+          },
+          "base": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "direcao": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "raio": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "altura": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "eixo": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "origem",
+              "direcao"
+            ],
+            "properties": {
+              "origem": {
+                "$ref": "#/$defs/ponto3"
+              },
+              "direcao": {
+                "$ref": "#/$defs/ponto3"
+              }
+            }
+          },
+          "perfil": {
+            "$ref": "#/$defs/perfil2"
+          },
+          "angulo": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 360
+          },
+          "plano": {
+            "enum": [
+              "XY",
+              "XZ",
+              "YZ"
+            ]
+          },
+          "de": {
+            "type": "number"
+          },
+          "ate": {
+            "type": "number"
+          },
+          "furos": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/perfil2"
+            }
+          },
+          "caminho": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "$ref": "#/$defs/ponto3"
+            }
+          },
+          "perfilBase": {
+            "$ref": "#/$defs/perfil2"
+          },
+          "perfilTopo": {
+            "$ref": "#/$defs/perfil2"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "conectores": {
+      "type": "array",
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tipo",
+          "sistema",
+          "posicao",
+          "direcao"
+        ],
+        "properties": {
+          "tipo": {
+            "enum": [
+              "tubo",
+              "eletrico"
+            ]
+          },
+          "sistema": {
+            "enum": [
+              "agua_fria",
+              "agua_quente",
+              "esgoto",
+              "ventilacao",
+              "pluvial",
+              "gas",
+              "incendio",
+              "outro",
+              "potencia",
+              "iluminacao",
+              "dados"
+            ]
+          },
+          "posicao": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "direcao": {
+            "$ref": "#/$defs/ponto3"
+          },
+          "diametro": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "tensao": {
+            "type": "number"
+          },
+          "potencia": {
+            "type": "number"
+          },
+          "fluxo": {
+            "enum": [
+              "entrada",
+              "saida",
+              "bidirecional"
+            ]
+          },
+          "parametroDiametro": {
+            "type": "string"
+          },
+          "ligacao": {
+            "enum": [
+              "rosca",
+              "solda",
+              "junta_elastica",
+              "flange"
+            ]
+          },
+          "polos": {
+            "enum": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      }
+    },
+    "tipoPeca": {
+      "enum": [
+        "joelho",
+        "te",
+        "cruzeta",
+        "luva",
+        "reducao",
+        "tampao",
+        "uniao",
+        "transicao"
+      ]
+    },
+    "identidade": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "modelo": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "fabricante": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "descricao": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "comentarios": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "notaChave": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "marcaTipo": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "codigoMontagem": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "custo": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ponto3": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "perfil2": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 2,
+        "maxItems": 2
+      }
+    }
+  }
+}

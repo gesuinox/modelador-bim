@@ -1,0 +1,291 @@
+{
+  "versao": 1,
+  "nome": "Smart TV 65 QD-Mini LED 65C6K",
+  "fabricante": "TCL",
+  "descricao": "TV de 65 polegadas com pés em V. Painel 1450 x 834 x 64 mm (Casas Bahia); pés e corpo traseiro estimados pela foto. VESA 300x300.",
+  "categoria": "equipamento_eletrico",
+  "identidade": {
+    "modelo": "65C6K",
+    "fabricante": "TCL",
+    "url": "https://www.casasbahia.com.br/smart-tv-tcl-65-polegadas-65c6k-qd-mini-led-4k-uhd-google-tv-144hz-hdr10/p/55069453",
+    "descricao": "Smart TV 65 polegadas QD-Mini LED 4K, 144 Hz, Google TV",
+    "comentarios": "Painel 1450 x 834 x 64 mm; 23,7 kg; VESA 300x300",
+    "custo": 3919
+  },
+  "materiais": [
+    {
+      "nome": "Plástico preto fosco",
+      "cor": "#1B1C1F",
+      "brilho": 0.2
+    },
+    {
+      "nome": "Tela preta brilhante",
+      "cor": "#0A0B0E",
+      "brilho": 0.95
+    },
+    {
+      "nome": "Metal grafite",
+      "cor": "#3B3E43",
+      "brilho": 0.5
+    },
+    {
+      "nome": "Prata",
+      "cor": "#B8BCC1",
+      "brilho": 0.7
+    }
+  ],
+  "parametros": [
+    {
+      "nome": "Largura",
+      "tipo": "comprimento",
+      "valor": 1450
+    },
+    {
+      "nome": "Profundidade",
+      "tipo": "comprimento",
+      "valor": 258
+    },
+    {
+      "nome": "Altura",
+      "tipo": "comprimento",
+      "valor": 909
+    },
+    {
+      "nome": "Altura do painel",
+      "tipo": "comprimento",
+      "valor": 834
+    },
+    {
+      "nome": "Profundidade do painel",
+      "tipo": "comprimento",
+      "valor": 64
+    },
+    {
+      "nome": "Polegadas",
+      "tipo": "numero",
+      "valor": 65
+    },
+    {
+      "nome": "VESA",
+      "tipo": "texto",
+      "valor": "300x300"
+    },
+    {
+      "nome": "Peso",
+      "tipo": "numero",
+      "valor": 23.7
+    }
+  ],
+  "solidos": [
+    {
+      "id": "painel",
+      "tipo": "caixa",
+      "centro": [
+        0,
+        -26,
+        492
+      ],
+      "tamanho": [
+        1450,
+        12,
+        834
+      ],
+      "material": "Plástico preto fosco"
+    },
+    {
+      "id": "tela",
+      "tipo": "caixa",
+      "centro": [
+        0,
+        -32.5,
+        499
+      ],
+      "tamanho": [
+        1432,
+        1,
+        806
+      ],
+      "material": "Tela preta brilhante"
+    },
+    {
+      "id": "logo",
+      "tipo": "caixa",
+      "centro": [
+        0,
+        -32.6,
+        84
+      ],
+      "tamanho": [
+        60,
+        1,
+        6
+      ],
+      "material": "Prata"
+    },
+    {
+      "id": "corpo_traseiro",
+      "tipo": "caixa",
+      "centro": [
+        0,
+        6,
+        460
+      ],
+      "tamanho": [
+        1120,
+        52,
+        560
+      ],
+      "material": "Plástico preto fosco"
+    },
+    {
+      "id": "subwoofer",
+      "tipo": "cilindro",
+      "base": [
+        0,
+        32,
+        360
+      ],
+      "direcao": [
+        0,
+        1,
+        0
+      ],
+      "raio": 70,
+      "altura": 4,
+      "material": "Metal grafite"
+    },
+    {
+      "id": "pe_esq_frente",
+      "tipo": "varredura",
+      "caminho": [
+        [
+          -645,
+          -20,
+          75
+        ],
+        [
+          -720,
+          -120,
+          0
+        ]
+      ],
+      "raio": 9,
+      "material": "Metal grafite"
+    },
+    {
+      "id": "pe_esq_tras",
+      "tipo": "varredura",
+      "caminho": [
+        [
+          -645,
+          20,
+          75
+        ],
+        [
+          -570,
+          120,
+          0
+        ]
+      ],
+      "raio": 9,
+      "material": "Metal grafite"
+    },
+    {
+      "id": "pe_dir_frente",
+      "tipo": "varredura",
+      "caminho": [
+        [
+          645,
+          -20,
+          75
+        ],
+        [
+          720,
+          -120,
+          0
+        ]
+      ],
+      "raio": 9,
+      "material": "Metal grafite"
+    },
+    {
+      "id": "pe_dir_tras",
+      "tipo": "varredura",
+      "caminho": [
+        [
+          645,
+          20,
+          75
+        ],
+        [
+          570,
+          120,
+          0
+        ]
+      ],
+      "raio": 9,
+      "material": "Metal grafite"
+    },
+    {
+      "id": "encaixe_pe_esq",
+      "tipo": "caixa",
+      "centro": [
+        -645,
+        0,
+        80
+      ],
+      "tamanho": [
+        40,
+        50,
+        10
+      ],
+      "material": "Metal grafite"
+    },
+    {
+      "id": "encaixe_pe_dir",
+      "tipo": "caixa",
+      "centro": [
+        645,
+        0,
+        80
+      ],
+      "tamanho": [
+        40,
+        50,
+        10
+      ],
+      "material": "Metal grafite"
+    }
+  ],
+  "conectores": [
+    {
+      "tipo": "eletrico",
+      "sistema": "potencia",
+      "posicao": [
+        460,
+        32,
+        260
+      ],
+      "direcao": [
+        0,
+        1,
+        0
+      ],
+      "polos": 2
+    },
+    {
+      "tipo": "eletrico",
+      "sistema": "dados",
+      "posicao": [
+        -460,
+        32,
+        300
+      ],
+      "direcao": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
