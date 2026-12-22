@@ -1,5 +1,7 @@
 # Modelador BIM
 
+**Português** · [English](README.en.md) · [Español](README.es.md)
+
 Skill gratuita para o seu agente de IA (ChatGPT, Claude, Gemini e outros) modelar **famílias paramétricas do Revit** a partir da foto, do link ou do nome de um produto.
 
 O agente escreve uma **receita** (`receita.json`) com as peças, os materiais, as medidas do fabricante e os conectores de água, esgoto e elétrica. Você importa no Revit com o botão **Modelador BIM** do plugin **[GRIFO AI](https://ai.grifoeng.com.br)**, também gratuito para isso e sem login.

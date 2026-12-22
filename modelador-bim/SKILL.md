@@ -9,6 +9,8 @@ Você vai modelar uma **família paramétrica do Revit** a partir de um produto 
 
 Download do plugin: https://ai.grifoeng.com.br/download (Revit 2023 a 2027).
 
+Converse com a pessoa no idioma dela, mesmo que estas instruções estejam em português. A receita é a exceção: as chaves e os valores fixos ficam exatamente como no esquema, que é o que o plugin lê, e os nomes de parâmetros seguem os exemplos (`Largura`, `Profundidade`, `Altura`...), para todas as famílias terem o mesmo padrão.
+
 ## Arquivos desta skill
 
 - `referencia/receita.schema.json`: o formato da receita. **Toda receita tem de seguir este schema**, sem campos inventados.
